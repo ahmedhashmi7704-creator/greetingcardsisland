@@ -1,0 +1,248 @@
+/* FooterSection.css */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+.footer{
+  width:100%;
+  background:#f3f3f3;
+  padding:70px 7%;
+}
+
+/* TOP */
+
+.footer-top{
+  text-align:center;
+}
+
+.footer-top h1{
+  font-size:2.7rem;
+  color:#111;
+  margin-bottom:15px;
+}
+
+.footer-top p{
+  color:#666;
+  margin-bottom:30px;
+}
+
+/* SUBSCRIBE */
+
+.subscribe-box{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:15px;
+  margin-bottom:40px;
+  flex-wrap:wrap;
+}
+
+.subscribe-box input{
+  width:320px;
+  padding:16px 20px;
+  border-radius:40px;
+  border:1px solid #ccc;
+  outline:none;
+  font-size:1rem;
+}
+
+.subscribe-box button{
+  padding:16px 28px;
+  border:none;
+  border-radius:40px;
+  background:#20c76f;
+  color:white;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* TRUSTPILOT */
+
+.trustpilot-box{
+  margin:auto;
+  max-width:620px;
+
+  background:white;
+
+  border-radius:30px;
+
+  padding:20px 25px;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:15px;
+
+  flex-wrap:wrap;
+
+  margin-bottom:70px;
+}
+
+.excellent{
+  font-size:1.5rem;
+  font-weight:600;
+}
+
+.rating{
+  font-size:1.7rem;
+  font-weight:bold;
+}
+
+.stars{
+  background:#00b67a;
+  color:white;
+
+  padding:5px 12px;
+  border-radius:5px;
+}
+
+.trustpilot{
+  color:#00b67a;
+  font-weight:600;
+}
+
+/* LINKS */
+
+.footer-links{
+  display:grid;
+  grid-template-columns:repeat(7,1fr);
+  gap:40px;
+
+  margin-bottom:70px;
+}
+
+.footer-column h3{
+  font-size:1.2rem;
+  margin-bottom:18px;
+  color:#111;
+}
+
+.footer-column a{
+  display:block;
+  margin-bottom:14px;
+
+  color:#444;
+  text-decoration:none;
+  font-size:0.95rem;
+}
+
+.support-title{
+  margin-top:35px;
+}
+
+/* BOTTOM */
+
+.footer-bottom{
+  border-top:1px solid #ddd;
+
+  padding-top:35px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  flex-wrap:wrap;
+  gap:30px;
+}
+
+.footer-logo{
+  width:176px;
+  max-height:initial;
+  height:35px;
+
+}
+
+.social-icons{
+  display:flex;
+  gap:15px;
+}
+
+.social-icons span{
+  width:40px;
+  height:40px;
+
+  border-radius:50%;
+
+  background:#20c76f;
+  color:white;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  cursor:pointer;
+}
+
+.footer-right{
+  display:flex;
+  align-items:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.store-buttons{
+  display:flex;
+  gap:10px;
+}
+
+.store-buttons button{
+  padding:12px 18px;
+  border:none;
+  border-radius:10px;
+
+  background:black;
+  color:white;
+
+  cursor:pointer;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1200px){
+
+  .footer-links{
+    grid-template-columns:repeat(3,1fr);
+  }
+
+}
+
+@media(max-width:768px){
+
+  .footer-top h1{
+    font-size:2rem;
+  }
+
+  .footer-links{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .footer-bottom{
+    flex-direction:column;
+    text-align:center;
+  }
+
+}
+
+@media(max-width:500px){
+
+  .footer-links{
+    grid-template-columns:1fr;
+  }
+
+  .subscribe-box input{
+    width:100%;
+  }
+
+  .subscribe-box button{
+    width:100%;
+  }
+
+  .trustpilot-box{
+    padding:20px;
+  }
+
+}

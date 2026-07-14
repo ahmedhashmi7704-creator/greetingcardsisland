@@ -1,0 +1,183 @@
+/* RSVPSection.css */
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.rsvp-section{
+  width: 100%;
+  min-height: 100vh;
+
+  padding: 80px 8%;
+
+  background: #f5f7fb;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 70px;
+
+  overflow: hidden;
+}
+
+/* LEFT SIDE */
+
+.rsvp-left{
+  flex: 1;
+}
+
+.rsvp-left h1{
+  font-size: 3rem;
+  line-height: 1;
+
+  color: #111;
+
+  margin-bottom: 40px;
+}
+
+.rsvp-left h1 span{
+  display: block;
+  color: #6d4df2;
+}
+
+/* FEATURES */
+
+.features-list{
+  margin-bottom: 40px;
+}
+
+.feature-line{
+  display: flex;
+  align-items: flex-start;
+
+  gap: 16px;
+
+  margin-bottom: 22px;
+}
+
+.feature-icon{
+  width: 36px;
+  height: 36px;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    80deg,
+    #4968d0,
+    #8d51e7,
+    #ff5985
+  );
+
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 0.9rem;
+
+  flex-shrink: 0;
+}
+
+.feature-line p{
+  font-size: 1.05rem;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* BUTTON */
+
+.browse-btn{
+  padding: 16px 34px;
+
+  border: none;
+  border-radius: 50px;
+
+  background: linear-gradient(
+    80deg,
+    #4968d0,
+    #8d51e7,
+    #ff5985
+  );
+
+  color: white;
+
+  font-size: 1rem;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.browse-btn:hover{
+  transform: translateY(-3px);
+}
+
+/* RIGHT SIDE */
+
+.rsvp-right{
+  flex: 1;
+
+  display: flex;
+  justify-content: center;
+}
+
+.rsvp-image{
+  width: 100%;
+  max-width: 580px;
+  height: 650px;
+
+  object-fit: cover;
+
+  border-radius: 35px;
+
+  box-shadow: 0 15px 35px rgba(0,0,0,0.18);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 992px){
+
+  .rsvp-section{
+    flex-direction: column;
+    text-align: center;
+
+    padding-top: 120px;
+  }
+
+  .feature-line{
+    justify-content: center;
+    text-align: left;
+  }
+
+  .rsvp-left h1{
+    font-size: 3rem;
+  }
+
+  .browse-btn{
+    margin-inline: auto;
+  }
+}
+
+@media(max-width: 600px){
+
+  .rsvp-left h1{
+    font-size: 2.2rem;
+  }
+
+  .rsvp-image{
+    height: 420px;
+  }
+
+  .feature-line p{
+    font-size: 0.95rem;
+  }
+
+  .browse-btn{
+    width: 100%;
+  }
+}

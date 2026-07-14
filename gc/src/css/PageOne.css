@@ -1,0 +1,142 @@
+/* HeroSection.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.hero {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 8%;
+  gap: 50px;
+  background: #f5f7fb;
+}
+
+/* LEFT SIDE */
+.hero-tittle{
+  font-size:80px ;
+}
+.hero-left {
+  flex: 1;
+  font-size:80px ;
+}
+
+.hero-left h1 {
+  font-size: 4rem;
+  line-height: 1.1;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+.hero-left h1 span {
+  color: #4f46e5;
+}
+
+.hero-left p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 30px;
+  max-width: 500px;
+  line-height: 1.7;
+}
+
+.hero-left button {
+  padding: 14px 32px;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-left button:hover {
+  background: #372fcf;
+}
+
+/* RIGHT SIDE */
+
+.hero-right {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bg-image {
+  width: 100%;
+  max-width: 500px;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.front-image {
+  position: absolute;
+  width: 300px;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 8px solid white;
+  bottom: 80px;
+  right: 190px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding-top: 100px;
+  }
+
+  .hero-left h1 {
+    font-size: 3rem;
+  }
+
+  .hero-left p {
+    margin: auto;
+    margin-bottom: 30px;
+  }
+
+  .hero-right {
+    margin-top: 40px;
+  }
+
+  .bg-image {
+    max-width: 100%;
+    height: 400px;
+  }
+
+  .front-image {
+    width: 220px;
+    height: 280px;
+    right: 0;
+    bottom: -30px;
+  }
+}
+
+@media (max-width: 500px) {
+  .hero-left h1 {
+    font-size: 2.2rem;
+  }
+
+  .bg-image {
+    height: 300px;
+  }
+
+  .front-image {
+    width: 180px;
+    height: 220px;
+  }
+}

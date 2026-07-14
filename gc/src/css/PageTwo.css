@@ -1,0 +1,218 @@
+/* GallerySection.css */
+.gallery-heading h1 span {
+  color: #4f46e5;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.gallery-section {
+  width: 100%;
+  min-height: 100vh;
+  background: #f5f7fb;
+  padding: 80px 8%;
+  overflow: hidden;
+}
+
+/* HEADING */
+
+.gallery-heading {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.gallery-heading h1 {
+  font-size: 3.5rem;
+  color: #111;
+  margin-bottom: 15px;
+}
+
+.gallery-heading p {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+/* IMAGE AREA */
+
+.gallery-container {
+  position: relative;
+  width: 100%;
+  min-height: 700px;
+ /* gap: 220px; */
+ display: flex;
+ gap: 120px;
+}
+
+/* LEFT CARD */
+
+.left-card {
+  position: absolute;
+  left: 20%;
+  top: 50px;
+  
+  
+}
+
+.left-bg {
+  width: 450px;
+
+  height: 500px;
+  background: url('../assets/trending_bg_cocktail_ blue.png');
+  background-size: cover;
+  border-radius: 30px;
+  position: absolute;
+  top: 30px;
+  left: -30px;
+
+}
+
+.left-image {
+  position: relative;
+  width: 350px;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 30px;
+  z-index: 2;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+  top:70px;
+  left: 18px;
+}
+
+/* RIGHT CARD */
+
+.right-card {
+  position: absolute;
+  right: 18%;
+  top: 220px;
+}
+
+.right-bg {
+  width: 450px;
+  height: 500px;
+  background: url('../assets/trending_bg_cocktail_ blue.png');
+  background-size: cover;
+  border-radius: 30px;
+  position: absolute;
+  top: -140px;
+  right: -30px;
+}
+
+.right-image {
+  position: relative;
+  width: 350px;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 30px;
+  z-index: 2;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+  top: -100px;
+  right: 18px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+  .gallery-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 100px;
+    min-height: auto;
+  }
+
+  .left-card,
+  .right-card {
+    position: relative;
+    left: auto;
+    right: auto;
+    top: auto;
+  }
+
+  .gallery-heading h1 {
+    font-size: 2.7rem;
+  }
+}
+
+@media (max-width: 500px) {
+
+  .gallery-heading h1 {
+    font-size: 2rem;
+  }
+
+  .left-image,
+  .right-image,
+  .left-bg,
+  .right-bg {
+    width: 260px;
+    height: 320px;
+  }
+
+  .left-bg {
+    left: -15px;
+    top: 15px;
+  }
+
+  .right-bg {
+    right: -15px;
+    top: -15px;
+  }
+
+
+  .party-btn {
+    font-size: 0.9rem;
+    padding: 12px 18px;
+  }
+
+   .left-party-btn {
+    font-size: 0.9rem;
+    padding: 12px 18px;
+  }
+
+
+
+
+
+
+}
+
+
+
+
+
+.party-btn {
+  margin-top:-45px;
+  padding: 14px 26px;
+  border: none;
+  border-radius: 40px;
+  background: white;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+
+}
+
+
+.left-party-btn{
+    margin-top: 125px;
+  padding: 14px 26px;
+  border: none;
+  border-radius: 40px;
+  background: white;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+ 
+}
